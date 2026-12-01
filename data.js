@@ -8,7 +8,7 @@ window.ADVENT_CONFIG = {
   "relationshipStartISO": "2025-01-14T00:00:00-03:00",
   "calendarYear": 2026,
   "calendarMonth": 11,
-  "gateAnswer": "140125",
+  "gateAnswer": "14",
   "lockedToasts": [
     "eh eh cablon, faltan {days} días todavía",
     "pelo pelo, no se espía antes de tiempo mamor",
@@ -39,7 +39,7 @@ window.ADVENT_DAYS = [
       "spotifyId": "6MXtWx5mWkj8XJaEqouzCW",
       "title": "Te Quiero X Eso",
       "artist": "MYA",
-      "note": "La banda q tenías en la funda del celu cuando empezamos a hablar. Me acuerdo que en diciembre de 2024 me la pasaste y me dijiste que te encantaba."
+      "note": "Una cancion de estos que no me caen bien pelo a ti te guta"
     }
   },
   {
