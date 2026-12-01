@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#10161b" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Para More" />
+  <link rel="manifest" href="./manifest.json" />
+  <title>25 Sobres — Para More</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Subtle winter-night starlight & gentle snow canvas -->
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <!-- Gate / Welcome Lock Screen -->
+  <section id="gate-screen" class="gate-screen" aria-label="Bienvenida">
+    <div class="gate-card">
+      <div class="wax-seal-emblem" aria-hidden="true">
+        <span>14</span>
+      </div>
+      <p class="eyebrow">Diciembre 2026</p>
+      <h1 class="gate-title">25 sobres para<br /><em>mole ganica</em></h1>
+      <p class="gate-subtitle">
+        No es el calendario de Dior de 800 dólares ni el de Todo Moda, pero este lo armé yo con cosas nuestras.
+      </p>
+
+      <form id="gate-form" class="gate-form" autocomplete="off">
+        <label for="gate-input" class="gate-label">
+          Filtro anti-intrusos:<br />
+          <strong>¿Qué día del mes cumplimos?</strong>
+        </label>
+        <div class="gate-input-row">
+          <input
+            id="gate-input"
+            type="text"
+            inputmode="numeric"
+            pattern="[0-9]*"
+            maxlength="2"
+            placeholder="Número"
+            enterkeyhint="go"
+            required
+          />
+          <button type="submit" class="btn-primary">Entrar</button>
+        </div>
+        <p id="gate-error" class="gate-error" role="alert" aria-live="polite"></p>
+      </form>
+      <p class="gate-footnote">De ale saen · Guardalo en tu pantalla de inicio</p>
+    </div>
+  </section>
+
+  <!-- Main Calendar App -->
+  <div id="app-shell" class="app-shell hidden">
+    <header class="hero-header">
+      <div class="hero-top-bar">
+        <button id="secret-date-pill" class="date-pill" type="button" title="Fecha actual">
+          <span class="dot-live"></span>
+          <span id="today-label">1 de diciembre</span>
+        </button>
+        <div class="progress-pill" aria-label="Progreso del calendario">
+          <span id="opened-count">0</span> / <span id="total-count">25</span> abiertos
+        </div>
+      </div>
+
+      <div id="preview-banner" class="preview-banner hidden">
+        <span>Modo Vista Previa (Ale) — Todos los días desbloqueados</span>
+        <button id="exit-preview-btn" type="button">Volver a fecha real</button>
+      </div>
+
+      <div class="hero-copy">
+        <p class="eyebrow">De ale saen para mole ganica</p>
+        <h1 class="hero-title">Nuestro diciembre</h1>
+        <p class="hero-desc">
+          Un sobre por día hasta Navidad. Si intentás abrir antes de tiempo te salta la alarma.
+        </p>
+      </div>
+
+      <!-- Progress Constellation -->
+      <div class="constellation-wrap" aria-label="Progreso de los 24 sobres">
+        <div class="constellation-track" id="constellation-track"></div>
+      </div>
+
+      <!-- Mini relationship counter -->
+      <div class="love-strip">
+        <div class="love-stat">
+          <span class="love-stat-val" id="days-together">686</span>
+          <span class="love-stat-lbl">días juntos</span>
+        </div>
+        <div class="love-divider"></div>
+        <div class="love-stat">
+          <span class="love-stat-val">488k</span>
+          <span class="love-stat-lbl">mensajes</span>
+        </div>
+        <div class="love-divider"></div>
+        <div class="love-stat">
+          <span class="love-stat-val" id="next-unlock-val">Hoy</span>
+          <span class="love-stat-lbl" id="next-unlock-lbl">Día 1 listo</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Featured Today / Countdown Spotlight -->
+    <section id="today-spotlight" class="today-spotlight" aria-label="Sobre destacado de hoy"></section>
+
+    <main class="calendar-main">
+      <div class="section-heading-row">
+        <h2 class="section-label">Los 25 sobrecitos</h2>
+        <div class="legend-dots" aria-hidden="true">
+          <span class="legend-item"><i class="leg-dot leg-today"></i>Hoy</span>
+          <span class="legend-item"><i class="leg-dot leg-opened"></i>Abierto</span>
+          <span class="legend-item"><i class="leg-dot leg-locked"></i>Próximo</span>
+        </div>
+      </div>
+
+      <div id="envelopes-grid" class="envelopes-grid" role="list">
+        <!-- 25 bento envelope cards rendered via JS -->
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <p>Armado por Ale para More · Diciembre 2026</p>
+      <p class="footer-sub">te amo muuuucho mucho muchísimo mi amor</p>
+    </footer>
+  </div>
+
+  <!-- Day Modal / Sheet -->
+  <div id="day-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-sheet" id="modal-sheet">
+      <div class="modal-handle" aria-hidden="true"></div>
+      <div class="modal-header">
+        <div class="modal-meta">
+          <span class="modal-day-badge" id="modal-day-badge">Día 1</span>
+          <span class="modal-date-tag" id="modal-date-tag">1 de diciembre</span>
+        </div>
+        <button id="modal-close" class="icon-close-btn" type="button" aria-label="Cerrar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-scroll-body" id="modal-body">
+        <!-- Dynamic content injected here -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Cheeky Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Celebration Sparks Layer -->
+  <div id="confetti-layer" class="confetti-layer" aria-hidden="true"></div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

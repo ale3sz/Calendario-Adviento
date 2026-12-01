@@ -1,0 +1,10 @@
+{
+  "name": "24 Sobres — Ale & More",
+  "short_name": "Para More",
+  "description": "Calendario de Adviento digital hecho por Ale para More.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#10161b",
+  "theme_color": "#10161b",
+  "orientation": "portrait"
+}
