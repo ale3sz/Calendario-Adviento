@@ -8,7 +8,7 @@ window.ADVENT_CONFIG = {
   "relationshipStartISO": "2025-01-14T00:00:00-03:00",
   "calendarYear": 2026,
   "calendarMonth": 11,
-  "gateAnswer": "14",
+  "gateAnswer": "140125",
   "lockedToasts": [
     "eh eh cablon, faltan {days} días todavía",
     "pelo pelo, no se espía antes de tiempo mamor",

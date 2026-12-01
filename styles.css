@@ -1768,3 +1768,27 @@ button {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Install on Phone Pill */
+.install-pill {
+  margin: 14px auto 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(223, 189, 122, 0.34);
+  background: rgba(223, 189, 122, 0.12);
+  color: var(--gold);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s ease, transform 0.18s ease, border-color 0.18s ease;
+}
+
+.install-pill:hover {
+  background: rgba(223, 189, 122, 0.2);
+  border-color: rgba(223, 189, 122, 0.55);
+  transform: translateY(-1px);
+}

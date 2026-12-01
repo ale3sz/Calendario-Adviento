@@ -136,7 +136,7 @@
         spawnCelebration(22);
         showApp();
       } else {
-        gateError.textContent = "nao tonti, pensá bien. pista: el primer mes cayó en san valentín.";
+        gateError.textContent = "nao tonti, pensá bien. pista: formato ddmmaa sin barras (enero de 2025).";
         gateInput.value = "";
         gateInput.focus();
       }
@@ -1105,7 +1105,74 @@
       .replace(/"/g, "&quot;");
   }
 
+  // ============================================================
+  // PWA INSTALL BUTTON & SERVICE WORKER
+  // ============================================================
+  function initInstallButton() {
+    const btn = document.getElementById("install-app-btn");
+    if (!btn) return;
+
+    const isStandalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+    if (isStandalone) return;
+
+    let deferredPrompt = null;
+
+    if ("serviceWorker" in navigator && window.location.protocol.startsWith("http")) {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    }
+
+    // Show button on mobile or whenever browser supports install prompt
+    btn.classList.remove("hidden");
+
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      deferredPrompt = e;
+      btn.classList.remove("hidden");
+    });
+
+    window.addEventListener("appinstalled", () => {
+      deferredPrompt = null;
+      btn.classList.add("hidden");
+      showToast("¡Listo! Ya quedó guardado en tu celu");
+    });
+
+    btn.addEventListener("click", async () => {
+      if (deferredPrompt) {
+        deferredPrompt.prompt();
+        const choice = await deferredPrompt.userChoice;
+        if (choice && choice.outcome === "accepted") {
+          btn.classList.add("hidden");
+        }
+        deferredPrompt = null;
+        return;
+      }
+
+      const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent);
+      modalDayBadge.textContent = "En tu celu";
+      modalDateTag.textContent = "Acceso directo";
+      modalBody.innerHTML = `
+        <h2 id="modal-title" class="modal-title">Guardalo en tu pantalla de inicio</h2>
+        <p class="letter-p">Así lo tenés como una app más con el ícono nuestro y entrás con un toque todos los días.</p>
+        ${isIOS
+          ? `<ul class="reasons-list">
+               <li><span class="reason-num">1</span><span>Tocá el botón <strong>Compartir</strong> (el cuadradito con la flecha hacia arriba en Safari).</span></li>
+               <li><span class="reason-num">2</span><span>Bajá y tocá <strong>"Agregar a inicio"</strong>.</span></li>
+               <li><span class="reason-num">3</span><span>Tocá <strong>Agregar</strong> arriba a la derecha ¡y listo!</span></li>
+             </ul>`
+          : `<ul class="reasons-list">
+               <li><span class="reason-num">1</span><span>Abrí el menú del navegador arriba a la derecha (los <strong>3 puntitos ⋮</strong>).</span></li>
+               <li><span class="reason-num">2</span><span>Tocá <strong>"Instalar aplicación"</strong> o <strong>"Agregar a la pantalla principal"</strong>.</span></li>
+               <li><span class="reason-num">3</span><span>Confirmá ¡y te queda el ícono en el celu!</span></li>
+             </ul>`
+        }
+      `;
+      modalBackdrop.classList.remove("hidden");
+      document.body.style.overflow = "hidden";
+    });
+  }
+
   // Boot
   initStarfield();
+  initInstallButton();
   initGate();
 })();

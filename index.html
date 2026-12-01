@@ -7,6 +7,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Para More" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
   <link rel="manifest" href="./manifest.json" />
   <title>25 Sobres — Para More</title>
 
@@ -35,7 +36,7 @@
       <form id="gate-form" class="gate-form" autocomplete="off">
         <label for="gate-input" class="gate-label">
           Filtro anti-intrusos:<br />
-          <strong>¿Qué día del mes cumplimos?</strong>
+          <strong>¿Cuándo es nuestro aniversario?</strong>
         </label>
         <div class="gate-input-row">
           <input
@@ -43,8 +44,8 @@
             type="text"
             inputmode="numeric"
             pattern="[0-9]*"
-            maxlength="2"
-            placeholder="Número"
+            maxlength="6"
+            placeholder="ddmmaa (sin /)"
             enterkeyhint="go"
             required
           />
@@ -104,6 +105,15 @@
           <span class="love-stat-lbl" id="next-unlock-lbl">Día 1 listo</span>
         </div>
       </div>
+
+      <button id="install-app-btn" class="install-pill hidden" type="button">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3v12" />
+          <path d="m7 10 5 5 5-5" />
+          <path d="M5 20h14" />
+        </svg>
+        <span>Guardar como app en el celu</span>
+      </button>
     </header>
 
     <!-- Featured Today / Countdown Spotlight -->
