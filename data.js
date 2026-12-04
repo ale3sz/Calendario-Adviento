@@ -204,7 +204,7 @@ window.ADVENT_DAYS = [
     "photo": {
       "src": "photos/PXL_20251009_213651767.MP.jpg",
       "caption": "Nosotloooos",
-      "date": "9 oct 2025"
+      "date": "8 de Dic 2025"
     },
     "paragraphs": [
       "Capaz ni te habías dado cuenta qué fecha es hoy, pero hace exactamente DOS AÑOS —el 8 de diciembre de 2024— nos vimos por primera vez en el parque y nos dimos nuestro primer beso.",
@@ -409,7 +409,7 @@ window.ADVENT_DAYS = [
       "spotifyId": "37YpL09HiAUe29O1eXBZwg",
       "title": "Hacer Bien",
       "artist": "Sous-Sol",
-      "note": "Me acuerdo cuando en enero de 2025 te la pasé de madrugada porque justo me había vuelto a aparecer cuando empezamos a hablar.",
+      "note": "",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/5e/2d/135e2d70-fc20-408b-224e-6e82cdcaa923/mzaf_2507084437305933806.plus.aac.p.m4a"
     }
   },
@@ -546,11 +546,10 @@ window.ADVENT_DAYS = [
       "Que en medio de cualquier quilombo siempre busques la forma de hacernos un hueco para vernos aunque sea un ratito."
     ],
     "music": {
-      "spotifyId": "7tgR5zkdJzZc5OgMBwhwwx",
-      "title": "En Mi Corazón Vivirás",
-      "artist": "Phil Collins (Tarzán)",
-      "note": "una nina cancion pala mi meme",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f7/15/e8/f715e85c-b43f-8883-f52f-7ca6fb02f468/mzaf_15429869916534447406.plus.aac.p.m4a"
+      "spotifyId": "4OIp3u67j4xFlsTRlDmpKf",
+      "title": "En Mi Corazón Estarás",
+      "artist": "Phil Collins",
+      "note": "una nina cancion pala mi meme"
     }
   },
   {
