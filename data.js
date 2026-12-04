@@ -76,7 +76,7 @@ window.ADVENT_DAYS = [
     },
     "paragraphs": [
       "Cada vez q veo esta foto del 21 de septiembre quedo re tonto, posta. Tenés esa sonrisa que me arregla cualquier día de mierda.",
-      "Y obvio que si pongo esta foto tiene que sonar esta canción. Como te dije aquella madrugada de enero: es de las más lindas que hay."
+      "Y obvio que si pongo esta foto tiene que sonar esta canción, que cada vez que la escucho es inevitable pensar en ti jiji"
     ],
     "sign": "ale saen",
     "music": {
@@ -98,7 +98,7 @@ window.ADVENT_DAYS = [
       "date": "12 jul 2026"
     },
     "paragraphs": [
-      "Podemos salir a comer, pasear o hacer mil cosas, pero no hay nada que le gane a estar así: vos acurrucada conmigo en casa, tranquilos, sin mirar la hora ni tener que volver temprano.",
+      "Podemos salir a comer, pasear o hacer mil cosas, pero no hay nada que le gane a estar así: vos acurrucada conmigo en casa, tranquilos, sin mirar la hora, solo muchos mimos",
       ""
     ],
     "sign": "testraño más mamor"
