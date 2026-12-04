@@ -16,6 +16,53 @@
   let secretTapCount = 0;
   let secretTapTimer = null;
   let isOpeningAnimation = false;
+  let bgAudio = new Audio();
+  bgAudio.loop = true;
+  let bgFadeTimer = null;
+
+  function stopBgMusic() {
+    clearInterval(bgFadeTimer);
+    try {
+      bgAudio.pause();
+      bgAudio.currentTime = 0;
+      bgAudio.removeAttribute("src");
+    } catch (_) {}
+  }
+
+  function startBgMusic(url, title) {
+    stopBgMusic();
+    if (!url) return;
+    bgAudio.src = url;
+    bgAudio.volume = 0;
+    const pill = document.createElement("button");
+    pill.type = "button";
+    pill.className = "bg-music-pill";
+    const setPill = (playing) => {
+      pill.innerHTML = `${iconHtml("music", 14)}<span>${escapeHtml(title)} · ${playing ? "Pausar" : "Sonar"}</span>`;
+      pill.classList.toggle("is-playing", playing);
+    };
+    setPill(true);
+    pill.addEventListener("click", () => {
+      if (bgAudio.paused) {
+        bgAudio.volume = 0.45;
+        bgAudio.play().then(() => setPill(true)).catch(() => setPill(false));
+      } else {
+        bgAudio.pause();
+        setPill(false);
+      }
+    });
+    modalBody.prepend(pill);
+
+    bgAudio.play().then(() => {
+      setPill(true);
+      let v = 0;
+      bgFadeTimer = setInterval(() => {
+        v = Math.min(0.45, v + 0.05);
+        bgAudio.volume = v;
+        if (v >= 0.45) clearInterval(bgFadeTimer);
+      }, 80);
+    }).catch(() => setPill(false));
+  }
 
   // Editorial SVG icons
   const ICONS = {
@@ -559,6 +606,9 @@
 
     if (item.music) {
       modalBody.insertAdjacentHTML("beforeend", buildMusicHtml(item.music));
+      if (item.music.previewUrl) {
+        startBgMusic(item.music.previewUrl, item.music.title);
+      }
     } else if (item.spotify) {
       modalBody.insertAdjacentHTML("beforeend", buildMusicHtml({
         spotifyId: item.spotify.trackId,
@@ -588,6 +638,7 @@
 
   function closeModal() {
     clearInterval(liveCounterInterval);
+    stopBgMusic();
     modalBackdrop.classList.add("hidden");
     document.body.style.overflow = "";
   }

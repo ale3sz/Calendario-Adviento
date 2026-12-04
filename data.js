@@ -39,7 +39,8 @@ window.ADVENT_DAYS = [
       "spotifyId": "6MXtWx5mWkj8XJaEqouzCW",
       "title": "Te Quiero X Eso",
       "artist": "MYA",
-      "note": "Una cancion de estos que no me caen bien pelo a ti te guta"
+      "note": "Una cancion de estos que no me caen bien pelo a ti te guta",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/70/60/47/70604728-2495-b40d-6cf6-90db349aa127/mzaf_13335916665793399117.plus.aac.p.m4a"
     }
   },
   {
@@ -83,7 +84,8 @@ window.ADVENT_DAYS = [
       "spotifyId": "4aKk0lWkAdVe9VcuygOTj4",
       "title": "Ojos Color Sol",
       "artist": "Calle 13",
-      "note": "Te la dediqué el 16 de enero de 2025 cuando recién arrancábamos y justo vos te llamás Sol. Imposible no acordarse."
+      "note": "Te la dediqué el 16 de enero de 2025 cuando recién arrancábamos y justo vos te llamás Sol. Imposible no acordarse.",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/3c/93/e13c9321-8a2b-d434-32fe-a8edc833d153/mzaf_4420269104860913612.plus.aac.p.m4a"
     }
   },
   {
@@ -123,7 +125,8 @@ window.ADVENT_DAYS = [
       "spotifyId": "1MAXdOA4Dtz6eJMz0nEq2H",
       "title": "Lonely Heart",
       "artist": "5 Seconds of Summer",
-      "note": "Me la pasaste en enero de 2025 diciendo que era de tu banda favorita y que escuchar 5SOS te mejora la vida."
+      "note": "Me la pasaste en enero de 2025 diciendo que era de tu banda favorita y que escuchar 5SOS te mejora la vida.",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/40/76/e2407630-ba83-d7bb-0fa1-b5483bd26e1f/mzaf_5782600003948548218.plus.aac.p.m4a"
     }
   },
   {
@@ -212,7 +215,8 @@ window.ADVENT_DAYS = [
       "spotifyId": "5PPEjIFKUGUThOYn8TTA11",
       "title": "11 y 6",
       "artist": "Fito Páez",
-      "note": "La canción que sonaba de fondo en nuestro primer beso. Literalmente historia nuestra."
+      "note": "La canción que sonaba de fondo en nuestro primer beso. Literalmente historia nuestra.",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/f4/13/b1f413ce-0bd9-db26-f00f-af7b0a990835/mzaf_18314935079134626238.plus.aac.p.m4a"
     }
   },
   {
@@ -236,7 +240,7 @@ window.ADVENT_DAYS = [
     "day": 10,
     "miniLabel": "Swiftie",
     "kicker": "Día 10 · Buzos combinados",
-    "title": "El famoso paper ring",
+    "title": "te amo musho",
     "type": "photo-music",
     "photo": {
       "src": "photos/IMG-20251101-WA0021.jpg",
@@ -247,12 +251,13 @@ window.ADVENT_DAYS = [
       "a pos estamos match aqui cablonazo",
       "lejo eta cancion nina pala ti"
     ],
-    "sign": "espero mi anillo de papel eh",
+    "sign": "espero mi anillo de papel",
     "music": {
       "spotifyId": "4y5bvROuBDPr5fuwXbIBZR",
       "title": "Paper Rings",
       "artist": "Taylor Swift",
-      "note": "Para la swiftie del closet más linda que existe."
+      "note": "Para la swiftie del closet más linda que existe.",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/2d/b7/052db7e1-e5cf-bfba-c309-9b3e31edeb37/mzaf_11390896675529863162.plus.aac.p.m4a"
     }
   },
   {
@@ -268,7 +273,7 @@ window.ADVENT_DAYS = [
       "caption": "ninas citas",
       "date": "23 abr 2026"
     },
-    "rewardNote": "4.616 veces 'mamor' entre los dos y contando. Y esa fotaza en el espejo dorado es una de mis favoritas de este año."
+    "rewardNote": "4.616 veces 'mamor' entre los dos y contando."
   },
   {
     "day": 12,
@@ -290,7 +295,8 @@ window.ADVENT_DAYS = [
       "spotifyId": "2LBqCSwhJGcFQeTHMVGwy3",
       "title": "Die For You",
       "artist": "The Weeknd",
-      "note": "Tu artista número uno del Spotify Wrapped (ese que decías que casi todas sus canciones son hormonales jakajakaj)."
+      "note": "Tu artista número uno del Spotify Wrapped (ese que decías que casi todas sus canciones son hormonales jakajakaj).",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/50/1a/50501a86-bd74-e90d-8a56-68c9b5e6e7d6/mzaf_4588197682084244913.plus.aac.p.m4a"
     }
   },
   {
@@ -336,7 +342,8 @@ window.ADVENT_DAYS = [
       "spotifyId": "2bj0KXVvn8qcd3TqNWIPUx",
       "title": "Me Voy Enamorando",
       "artist": "Chino & Nacho",
-      "note": "El 15 de enero de 2025 me dijiste 'SIEMPRE QUISE QUE ME DEDICARAN ESA CANCIÓN, la había puesto en una notita'. No podía no estar en nuestro día 14."
+      "note": "El 15 de enero de 2025 me dijiste 'SIEMPRE QUISE QUE ME DEDICARAN ESA CANCIÓN, la había puesto en una notita'. No podía no estar en nuestro día 14.",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/d4/92/39d49221-9917-9dc7-1727-d8be776430a1/mzaf_165792066465203377.plus.aac.p.m4a"
     }
   },
   {
@@ -359,7 +366,8 @@ window.ADVENT_DAYS = [
       "spotifyId": "6gU9AOSCFir79hG76TTXYN",
       "title": "Red Desert",
       "artist": "5 Seconds of Summer",
-      "note": ""
+      "note": "",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/50/f7/5c50f7ad-fd57-faca-7626-5c614648e407/mzaf_13963805673210414681.plus.aac.p.m4a"
     }
   },
   {
@@ -377,7 +385,8 @@ window.ADVENT_DAYS = [
       "spotifyId": "3Y3nRbS2YvT8LsYxvDylny",
       "title": "Disconnected",
       "artist": "5 Seconds of Summer",
-      "note": "Escuchala tranqui cuando necesites desconectar un rato."
+      "note": "Escuchala tranqui cuando necesites desconectar un rato.",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/34/50/df3450ed-6321-9ae2-749b-4c498a89d70b/mzaf_16553771027464099752.plus.aac.p.m4a"
     }
   },
   {
@@ -400,7 +409,8 @@ window.ADVENT_DAYS = [
       "spotifyId": "37YpL09HiAUe29O1eXBZwg",
       "title": "Hacer Bien",
       "artist": "Sous-Sol",
-      "note": "Me acuerdo cuando en enero de 2025 te la pasé de madrugada porque justo me había vuelto a aparecer cuando empezamos a hablar."
+      "note": "Me acuerdo cuando en enero de 2025 te la pasé de madrugada porque justo me había vuelto a aparecer cuando empezamos a hablar.",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/5e/2d/135e2d70-fc20-408b-224e-6e82cdcaa923/mzaf_2507084437305933806.plus.aac.p.m4a"
     }
   },
   {
@@ -488,7 +498,8 @@ window.ADVENT_DAYS = [
       "spotifyId": "4NVKKVu4lMvxelWoH6G0JB",
       "title": "Verano del '92",
       "artist": "Los Piojos",
-      "note": "Para ir entrando en clima de vacaciones."
+      "note": "Para ir entrando en clima de vacaciones.",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/c6/b3/79c6b336-e9f9-4b5f-9504-10b71bab7986/mzaf_14261653420215792213.plus.aac.p.m4a"
     }
   },
   {
@@ -538,7 +549,8 @@ window.ADVENT_DAYS = [
       "spotifyId": "7tgR5zkdJzZc5OgMBwhwwx",
       "title": "En Mi Corazón Vivirás",
       "artist": "Phil Collins (Tarzán)",
-      "note": "una nina cancion pala mi meme"
+      "note": "una nina cancion pala mi meme",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f7/15/e8/f715e85c-b43f-8883-f52f-7ca6fb02f468/mzaf_15429869916534447406.plus.aac.p.m4a"
     }
   },
   {
@@ -593,7 +605,8 @@ window.ADVENT_DAYS = [
       "spotifyId": "2w1rgt3mIKrEGsEMalyIqy",
       "title": "Rompecabezas de Amor",
       "artist": "Las Pastillas del Abuelo",
-      "note": "La canción más importante, para el final. Te lo dije mil veces desde diciembre de 2024: es la que mejor describe la palabra amor que yo siento por vos."
+      "note": "La canción más importante, para el final. Te lo dije mil veces desde diciembre de 2024: es la que mejor describe la palabra amor que yo siento por vos.",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/ee/dd/8beedd96-8bf1-4825-4725-092cbd500770/mzaf_13581068412806188186.plus.aac.p.m4a"
     }
   }
 ];

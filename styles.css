@@ -1792,3 +1792,22 @@ button {
   border-color: rgba(223, 189, 122, 0.55);
   transform: translateY(-1px);
 }
+
+/* Background auto-play music pill */
+.bg-music-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  margin-bottom: 12px;
+  border-radius: 999px;
+  background: rgba(158, 42, 59, 0.1);
+  border: 1px solid rgba(158, 42, 59, 0.25);
+  color: var(--crimson);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.bg-music-pill:active {
+  transform: scale(0.96);
+}
