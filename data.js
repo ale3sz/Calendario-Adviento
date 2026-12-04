@@ -179,13 +179,8 @@ window.ADVENT_DAYS = [
     "day": 7,
     "miniLabel": "Raspadita",
     "kicker": "Día 7 · Vale #2",
-    "title": "Ya que ayer salieron los fideos",
+    "title": "Un valecito para tu",
     "type": "scratch",
-    "photo": {
-      "src": "photos/PXL_20251009_213651767.MP.jpg",
-      "caption": "Nosotloooos",
-      "date": "9 oct 2025"
-    },
     "paragraphs": [
       "No podía faltar esto en el calendario. Raspá abajo y cobramelo cuando quieras."
     ],
@@ -204,13 +199,13 @@ window.ADVENT_DAYS = [
     "title": "Dos años de nuestro primer beso",
     "type": "photo-music",
     "photo": {
-      "src": "photos/PXL_20260123_200609687.MP.jpg",
-      "caption": "aaa que nina memeeee",
-      "date": "23 ene 2026"
+      "src": "photos/PXL_20251009_213651767.MP.jpg",
+      "caption": "Nosotloooos",
+      "date": "9 oct 2025"
     },
     "paragraphs": [
       "Capaz ni te habías dado cuenta qué fecha es hoy, pero hace exactamente DOS AÑOS —el 8 de diciembre de 2024— nos vimos por primera vez en el parque y nos dimos nuestro primer beso.",
-      " Quién iba a decir en ese momento que dos años después íbamos a estar planeando vacaciones juntos y acomodandocada una de nuestras horas para estar con el otro."
+      "Quién iba a decir en ese momento que dos años después íbamos a estar planeando vacaciones juntos y acomodando cada una de nuestras horas para estar con el otro."
     ],
     "sign": "felices 2 años de ese primer beso, mi vida",
     "music": {
